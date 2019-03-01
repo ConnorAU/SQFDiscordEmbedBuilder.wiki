@@ -38,3 +38,11 @@ When using config templates, the only sqf you need to use is this:
 ```sqf
 [type,parameters] call DiscordEmbedBuilder_fnc_buildCfg;
 ```
+
+1. Type: STRING - The name of the config class in `CfgDiscordEmbedBuilder` you wish to use.
+2. Parameters: ARRAY (optional) - Any value you want to use in the embed. 
+
+Parameters are used in `message`, `username`, `embed title`, `embed description`, `author name`, `footer text`, `field name` and `field content` with the `format` command: 
+```sqf
+format([string]+parameters);
+```
