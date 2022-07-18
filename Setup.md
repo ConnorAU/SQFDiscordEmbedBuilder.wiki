@@ -3,5 +3,5 @@ The following instructions are for an Arma 3 Server using the latest [release](h
 2. Add the mod to your command line `-serverMod=@DiscordEmbedBuilder`
 
 #### Note
-- You may need to install [.NET Framework 4.5.2](https://www.microsoft.com/en-au/download/details.aspx?id=42642).
+- You may need to install [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472).
 - This addon was built, tested and intended for use on Arma 3 Dedicated Server.
